@@ -1,0 +1,30 @@
+## .NET build output
+bin/
+obj/
+publish/
+artifacts/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Test and coverage output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## Local runtime data and temporary files
+*.tmp
+*.log
+settings.json
+traffic.json
+
+## OS files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/

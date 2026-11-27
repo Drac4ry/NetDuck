@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="NetDuck">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25314B"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="duck" x1="88" y1="58" x2="176" y2="204" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE98A"/>
+      <stop offset="1" stop-color="#FFC94D"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="64" fill="url(#bg)"/>
+  <circle cx="128" cy="126" r="88" fill="#FFFFFF" opacity=".05"/>
+  <path d="M72 151c0-45 27-78 66-78 38 0 65 29 65 70 0 39-28 62-66 62-38 0-65-20-65-54Z" fill="url(#duck)"/>
+  <circle cx="157" cy="78" r="42" fill="url(#duck)"/>
+  <path d="M185 83c17-5 35 2 43 14-12 13-29 18-47 11Z" fill="#FF8A3D"/>
+  <path d="M190 98c9 1 17-1 24-6-6 10-16 15-28 14Z" fill="#E86E2C"/>
+  <circle cx="169" cy="72" r="6.5" fill="#172033"/>
+  <circle cx="171" cy="70" r="2" fill="#FFFFFF"/>
+  <path d="M89 147c18 14 45 20 73 13-8 24-29 35-52 30-18-4-28-18-21-43Z" fill="#F5B93D" opacity=".72"/>
+  <path d="M54 207c20-16 42-22 70-17-18 8-32 20-41 37-13-4-23-10-29-20Z" fill="#4FD1A5"/>
+  <path d="M201 207c-20-16-42-22-70-17 18 8 32 20 41 37 13-4 23-10 29-20Z" fill="#FFA14A"/>
+</svg>
